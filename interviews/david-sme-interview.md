@@ -25,7 +25,7 @@
 
 ## How to Do This Interview (David, Start Here)
 
-Thanks for doing this. We want to publish Content Workshop's take on what makes CyberMarketingCon different from every other conference on the calendar, told through four years of showing up: the 2023 and 2024 content agency awards, the 2025 Agency of the Year win, and this year's "From Slop to Story" talk. It's a reflective piece for cybersecurity marketing leaders, the CMC community, and peers who've never been. It only works in your voice, with your stories and your honest opinions, including the critical ones.
+Thanks for doing this. We want to publish Content Workshop's take on what makes CyberMarketingCon different from every other conference on the calendar, told through four years of showing up: the 2023 and 2024 content marketing agency awards, Agency of the Year in 2025 and again in 2026, and this year's "From Slop to Story" talk. It's a reflective piece for cybersecurity marketing leaders, the CMC community, and peers who've never been. It only works in your voice, with your stories and your honest opinions, including the critical ones.
 
 You won't read through a list of questions. An AI assistant will interview you **one question at a time** and ask a follow-up only when it would help.
 
@@ -72,14 +72,12 @@ From Content Workshop's existing posts. Treat as background. If David's answer c
 
 | Year | What our posts say | Post |
 |---|---|---|
-| 2023 | Named Cybersecurity Content Agency of the Year | Referenced in the 2025 award post |
+| 2023 | Named Cybersecurity Content Marketing Agency of the Year | Referenced in the 2025 and 2026 award posts |
 | 2024 | Named Cybersecurity Content Marketing Agency of the Year at the Marquee Awards, presented by the Cybersecurity Marketing Society | contentworkshop.com/marquee-award-for-cybersecurity-content-marketing-agency-of-the-year/ (2024-12-12) |
 | 2025 | Named Cybersecurity Marketing Agency of the Year, the top honor; post sections include "From the Stage to the Ring" | contentworkshop.com/cybersecurity-marketing-agency-of-the-year/ (2025-12-18) |
-| 2026 | Brought the AI Marketing Maturity Model, David's talk "From Slop to Story," and "a very unwelcome rival" brand character | contentworkshop.com/cybercon-2026-teaser/ (2026-11-04) |
+| 2026 | CMC in Austin, Texas. David's talk "From Slop to Story: Scaling Your Brand Voice with AI" (November 16) introduced the AI Marketing Maturity Model; the Artisanal Slop Co. parody booth ran next to ours. Named Cybersecurity Marketing Agency of the Year again on November 17: the fourth consecutive Marquee Award | contentworkshop.com/cybercon-2026-teaser/ (2026-11-04); contentworkshop.com/cybersecurity-marketing-agency-of-2026/ (2026-11-19) |
 
 **Overlap rule:** these posts announce wins and preview the show. This piece is reflective. When an answer restates what a post already says (an award, a talk summary), ask once: "Our post covered that. What's the part we didn't say?" Then move on.
-
-**Timing:** the 2026 teaser was published 2026-11-04. If David indicates the 2026 show hasn't happened yet when you reach Q2.4, use that question's alternate wording.
 
 ### Core rules
 
@@ -236,7 +234,7 @@ After the Wrap-Up section (or on `finish`), set **Interview status:** Complete, 
 
 ### Q2.1 · 2023: where we started
 
-**Ask:** "In 2023, Content Workshop was named Cybersecurity Content Agency of the Year. What was Content Workshop like as a company back then, and what do you remember most about that year's show?"
+**Ask:** "In 2023, Content Workshop was named Cybersecurity Content Marketing Agency of the Year. What was Content Workshop like as a company back then, and what do you remember most about that year's show?"
 
 **Follow up if:**
 - *They focus only on the award* → "Setting the award aside, what did you learn at that show?"
@@ -282,15 +280,13 @@ After the Wrap-Up section (or on `finish`), set **Interview status:** Complete, 
 
 **Content signal:**
 
-### Q2.4 · ⭐ 2026: From Slop to Story
+### Q2.4 · ⭐ 2026: From Slop to Story, and a four-peat
 
-**Ask:** "This year you gave the talk 'From Slop to Story,' brought the AI Marketing Maturity Model, and brought along a very unwelcome rival. How did the room react, and what surprised you?"
-
-*Alternate wording if the 2026 show hasn't happened yet:* "This year you're giving the talk 'From Slop to Story' and bringing the AI Marketing Maturity Model and a very unwelcome rival. Why those three, and why at CMC specifically?"
+**Ask:** "This year you gave the talk 'From Slop to Story,' brought the AI Marketing Maturity Model, set up Artisanal Slop Co. next door, and won a fourth straight Marquee Award. What surprised you most about this year's show?"
 
 **Follow up if:**
 - *They summarize the talk* → "Our teaser covered the talk. What did you hear back from people that you didn't expect?"
-- *They mention the rival without explaining the thinking* → "Why bring a rival to a conference? What was it meant to do?"
+- *They mention Artisanal Slop Co. without explaining the thinking* → "Why bring a fake rival to a conference? What was it meant to do?"
 
 **Answer:**
 >
@@ -524,7 +520,7 @@ Turn David Ebner's completed interview into a prioritized, production-ready cont
 - **Priority topics:** what makes CMC different from other conferences; Content Workshop's four years at CMC (2023 to 2026); how the room and the cybersecurity marketing community changed; the 2026 "From Slop to Story" talk; how to get value from an industry-specific conference
 - **Off-limits:** unannounced Content Workshop plans for 2027 or beyond, unless cleared; negative comments about named conferences, agencies, vendors, or people
 - **Review rules:** anonymize client names unless David clears them; fact-check any statistic or external fact; verify award names, years, and the presenting organization; get clearance before naming any attendee, speaker, organizer, or other conference
-- **Existing posts to build on, not repeat:** the 2024 and 2025 award announcements and the 2026 CMC teaser (see the "What we already know" table in Part 2)
+- **Existing posts to build on, not repeat:** the 2024, 2025, and 2026 award announcements and the 2026 CMC teaser (see the "What we already know" table in Part 2)
 
 ### Ground rules
 
