@@ -68,7 +68,7 @@ Check that these devices render in the CMS: TO FILL (pull-quote style, image cap
 ## 6. Guardrails
 
 - **The holiday storyline is off-limits.** A separate storyline in which Artisanal Slop Co. becomes self-aware and fires the team runs around the holidays. Don't mention, hint at, or set it up. Exclude anything flagged `[HOLIDAY]`.
-- **Leave Artisanal Slop Co. alive.** Don't write an ending that shuts it down or retires Hal for good, which would contradict the holiday storyline. TO CONFIRM with the content team.
+- **Leave Artisanal Slop Co. alive.** Don't write an ending that shuts it down or retires Hal for good, which would contradict the holiday storyline. Confirmed by the content team.
 - **Interview flags:**
   - `[BIT]` and `[TALKING HEAD]` lines can run as quotes, never as narrated fact.
   - `[CHECK]` items stay out of the draft unless verified, or go in with a reviewer comment.
